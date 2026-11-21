@@ -38,10 +38,14 @@ setup_links() {
   )
 }
 
-mirror_update() {
+pacman_config() {
+  printf "Pacman config\n"
+  grep -q "ILoveCandy" /etc/pacman.conf || sudo sed -i "/VerbosePkgLists/a ILoveCandy" /etc/pacman.conf
+  sudo sed -i '/Color/ s/^#//; /VerbosePkgLists/ s/^#//; /ParallelDownloads/ s/^#//' /etc/pacman.conf
+
   printf "Mirrors update\n"
   sudo pacman --noconfirm -Syu reflector
-  sudo reflector --country Brazil,Chile --protocol https --sort rate --save /etc/pacman.d/mirrorlist || true
+  sudo reflector --country Brazil,Chile --protocol https --age 12 --sort rate --save /etc/pacman.d/mirrorlist || true
 }
 
 install_loop() {
@@ -70,10 +74,6 @@ basic_config() {
   local shell=$(command -v zsh)
   local user=$(whoami)
   sudo chsh -s "${shell}" "${user}"
-
-  printf "Pacman config\n"
-  grep -q "ILoveCandy" /etc/pacman.conf || sudo sed -i "/VerbosePkgLists/a ILoveCandy" /etc/pacman.conf
-  sudo sed -i '/Color/ s/^#//; /VerbosePkgLists/ s/^#//; /ParallelDownloads/ s/^#//' /etc/pacman.conf
 }
 
 clean_up() {
@@ -89,7 +89,7 @@ case "$1" in
     ;;
   fresh)
     setup_links
-    mirror_update
+    pacman_config
     install_loop
     basic_config
     clean_up
