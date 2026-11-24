@@ -74,6 +74,9 @@ basic_config() {
   local shell=$(command -v zsh)
   local user=$(whoami)
   sudo chsh -s "${shell}" "${user}"
+
+  printf "Enable weekly SSD trim\n"
+  sudo systemctl enable fstrim.timer
 }
 
 clean_up() {

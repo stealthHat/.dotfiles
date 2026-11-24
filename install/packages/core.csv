@@ -17,3 +17,4 @@
  ,pass-otp,"A pass extension for managing one-time-password (OTP) tokens."
  ,bind,"A complete, highly portable implementation of the DNS protocol"
  ,bottom,"A graphical process/system monitor"
+ ,dosfstools,"DOS filesystem utilities"

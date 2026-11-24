@@ -19,7 +19,7 @@ Run `install/autorice-deploy <command>`: `fresh` runs every step below in order,
 - `setup_links`: Make symbolic links from `.dotfiles/home` to `$HOME` and from `install/etc` to `/etc`, and remove links left behind by files deleted from the repo.
 - `mirror_update`: Upgrade the system, then pick the fastest HTTPS mirrors in Brazil and Chile with reflector.
 - `install_loop`: Install all the packages on [packages](https://github.com/stealthHat/.dotfiles/tree/master/install/packages) (including my forks of [suckless](https://suckless.org/) [DWM](https://github.com/stealthHat/dwm), [Slstatus](https://github.com/stealthHat/slstatus), and [St](https://github.com/stealthHat/st), plus upstream [dmenu](https://tools.suckless.org/dmenu/)) and the tool versions pinned in `mise.lock`.
-- `basic_config`: Create the XDG user folders, set zsh as the default shell, and make pacman look pretty.
+- `basic_config`: Create the XDG user folders, set zsh as the default shell, enable the weekly SSD trim timer, and make pacman look pretty.
 - `clean_up`: Remove bash leftovers from `$HOME` and reboot.
 
 Disclaimer: This script has only been tested on Arch Linux (a fresh install is recommended).
