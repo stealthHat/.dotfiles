@@ -29,6 +29,7 @@ setup_links() {
     shopt -s dotglob
     cd "${root_dir}/home"
     find * -type d -exec mkdir -pv "${HOME}/{}" \;
+    mkdir -pv "${HOME}/.local/state/zsh" "${HOME}/.cache/zsh"
     find * -type f -exec ln -sfv "${PWD}/{}" "${HOME}/{}" \;
     find . -type d -exec find "${HOME}/{}" -maxdepth 1 -xtype l -lname "${root_dir}/home/*" -print -delete \;
 
