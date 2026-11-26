@@ -1,18 +1,22 @@
 #!/bin/zsh
 
-# Function to source files if they exist
-function add_file() {
-  [[ -f "${ZDOTDIR}/$1" ]] && . "${ZDOTDIR}/$1"
+function add_plugin() {
+  local plugin_repo="${1}"
+  local plugin_name="${plugin_repo#*/}"
+  local plugin_dir="${ZDOTDIR}/plugins/${plugin_name}"
+
+  [[ -d "${plugin_dir}" ]] || git clone --quiet --depth=1 "https://github.com/${plugin_repo}.git" "${plugin_dir}"
+  . "${plugin_dir}/${plugin_name}.plugin.zsh"
 }
 
-# Download and source plugin
-function add_plugin() {
-  local plugin_dir="${ZDOTDIR}/plugins/"
-  local plugin_name=${1#*/}
+function update_plugins() {
+  local plugin_dir plugin_file
 
-  if [[ -d "${plugin_dir}/${plugin_name}" ]]; then
-    . "${plugin_dir}/${plugin_name}/${plugin_name}.plugin.zsh"
-  else
-    git clone "https://github.com/$1.git" "${plugin_dir}/${plugin_name}" --depth=1
-  fi
+  for plugin_dir in "${ZDOTDIR}"/plugins/*(/); do
+    print -r -- "${plugin_dir:t}"
+    git -C "${plugin_dir}" pull --ff-only
+    for plugin_file in "${plugin_dir}"/**/*.zsh(.); do
+      zcompile -UR "${plugin_file}"
+    done
+  done
 }

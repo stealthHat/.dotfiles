@@ -1,0 +1,21 @@
+#!/bin/zsh
+
+zle_highlight=('paste:none')
+
+typeset -gA ZSH_HIGHLIGHT_STYLES ZSH_HIGHLIGHT_REGEXP
+
+ZSH_HIGHLIGHT_HIGHLIGHTERS=(regexp main brackets)
+ZSH_HIGHLIGHT_REGEXP+=('^git +[a-z-]+' 'fg=yellow')
+ZSH_HIGHLIGHT_STYLES+=(
+  path                           'fg=magenta,underline'
+  single-hyphen-option           'fg=cyan'
+  double-hyphen-option           'fg=cyan'
+  globbing                       'fg=blue,bold'
+  history-expansion              'fg=blue,bold'
+  redirection                    'none'
+  precommand                     'fg=green'
+  command-substitution-delimiter 'none'
+  bracket-level-1                'fg=green,bold'
+  bracket-level-2                'fg=yellow,bold'
+  bracket-level-3                'fg=cyan,bold'
+)

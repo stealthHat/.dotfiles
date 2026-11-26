@@ -1,17 +1,16 @@
 #!/bin/zsh
 
-source "${ZDOTDIR}/zsh_manager"
+. "${ZDOTDIR}/zsh_manager"
 
-# Normal files to .
 . "${ZDOTDIR}/zsh_opt"
 . "${ZDOTDIR}/zsh_completion"
 . "${ZDOTDIR}/zsh_prompt"
+. "${ZDOTDIR}/zsh_highlight"
 . "${ZDOTDIR}/zsh_vim"
 . "${ZDOTDIR}/zsh_aliases"
 
-# Plugins
-add_plugin "zdharma-continuum/fast-syntax-highlighting"
-add_plugin "hlissner/zsh-autopair"
-add_plugin "zsh-users/zsh-autosuggestions"
+ZSH_AUTOSUGGEST_MANUAL_REBIND=1
+add_plugin 'zsh-users/zsh-autosuggestions'
+add_plugin 'zsh-users/zsh-syntax-highlighting'
 
 eval "$(zoxide init zsh)"

@@ -1,7 +1,7 @@
 #!/bin/zsh
 
-export BROWSER="librewolf"
-export EDITOR="nvim"
+export BROWSER='librewolf'
+export EDITOR='nvim'
 
 export XDG_CACHE_HOME="${HOME}/.cache"
 export XDG_CONFIG_HOME="${HOME}/.config"
@@ -21,11 +21,10 @@ export WGETRC="${XDG_CONFIG_HOME}/wget/wgetrc"
 export XAUTHORITY="${XDG_CONFIG_HOME}/Xauthority"
 export XINITRC="${XDG_CONFIG_HOME}/X11/xinitrc"
 export ZDOTDIR="${XDG_CONFIG_HOME}/zsh"
-export _JAVA_OPTIONS=-Djava.util.prefs.userRoot="${XDG_CONFIG_HOME}/java"
+export _JAVA_OPTIONS="-Djava.util.prefs.userRoot=${XDG_CONFIG_HOME}/java"
 
-export LESSHISTFILE="-"
-export LESSHISTSIZE=0
 export LESS='-R -M -i -j.5 --incsearch'
+export LESSHISTFILE='-'
 export MANPAGER='less --use-color -Dd+c -Du+g'
 export MANROFFOPT='-P -c'
 
