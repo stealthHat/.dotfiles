@@ -8,6 +8,7 @@
  ,zip,"Compressor/archiver for creating and modifying zipfiles"
  ,openssh,"SSH protocol implementation for remote login, command execution and file transfer"
  ,zsh,"A very advanced and programmable command interpreter (shell) for UNIX"
+ ,zsh-completions,"Additional completion definitions for Zsh"
  ,tmux,"Terminal multiplexer"
  ,neovim,"Fork of Vim aiming to improve user experience, plugins, and GUIs"
  ,zoxide,"A smarter cd command for your terminal"
