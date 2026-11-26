@@ -19,3 +19,4 @@
  ,bind,"A complete, highly portable implementation of the DNS protocol"
  ,bottom,"A graphical process/system monitor"
  ,dosfstools,"DOS filesystem utilities"
+ ,wireless-regdb,"Central Regulatory Domain Database"
