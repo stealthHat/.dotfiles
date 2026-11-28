@@ -75,9 +75,13 @@ basic_config() {
   local shell=$(command -v zsh)
   local user=$(whoami)
   sudo chsh -s "${shell}" "${user}"
+}
 
-  printf "Enable weekly SSD trim\n"
+services_config() {
+  printf "Configuring services\n"
   sudo systemctl enable fstrim.timer
+  sudo systemctl mask systemd-binfmt.service systemd-userdbd.socket systemd-userdbd.service
+  systemctl --user mask p11-kit-server.socket
 }
 
 clean_up() {
@@ -96,10 +100,14 @@ case "$1" in
     pacman_config
     install_loop
     basic_config
+    services_config
     clean_up
     ;;
   install)
     install_loop
+    ;;
+  services)
+    services_config
     ;;
   "") printf ":: autorice needs a argument ::\n" ;;
   *) printf ":: Invalid option: %s ::\n" "$1" ;;
