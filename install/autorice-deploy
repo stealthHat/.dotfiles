@@ -79,8 +79,18 @@ basic_config() {
 
 services_config() {
   printf "Configuring services\n"
+
   sudo systemctl enable fstrim.timer
-  sudo systemctl mask systemd-binfmt.service systemd-userdbd.socket systemd-userdbd.service
+
+  sudo systemctl mask \
+    sshd-unix-local.socket \
+    systemd-userdbd.socket
+
+  sudo systemctl mask \
+    systemd-userdbd.service \
+    systemd-binfmt.service \
+    NetworkManager-wait-online.service
+
   systemctl --user mask p11-kit-server.socket
 }
 
