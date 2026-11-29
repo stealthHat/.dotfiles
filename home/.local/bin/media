@@ -1,0 +1,6 @@
+#!/bin/bash
+
+readonly names=$(busctl --user list --no-legend --no-pager)
+readonly player=$(grep -o -m1 'org\.mpris\.MediaPlayer2\.[^ ]*' <<<"${names}")
+
+busctl --user call "${player}" /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player "${1:-PlayPause}"
