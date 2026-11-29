@@ -14,6 +14,4 @@ packer = "1.16.2"
 terraform-ls = "latest"
 terragrunt-ls = "latest"
 golangci-lint-langserver = "latest"
-
-cliamp = "latest"
 kubecolor = "latest"
