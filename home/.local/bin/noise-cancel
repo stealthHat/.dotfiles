@@ -1,0 +1,9 @@
+#!/bin/bash
+
+readonly unit=filter-chain.service
+
+if systemctl --user --quiet is-active "${unit}"; then
+  systemctl --user stop "${unit}" && printf 'noise canceling disabled\n'
+else
+  systemctl --user start "${unit}" && printf 'noise canceling enabled\n'
+fi
