@@ -19,4 +19,4 @@
  ,github-cli,"The GitHub CLI"
  ,difftastic,"An experimental diff tool that compares files based on their syntax"
  ,jq,"Command-line JSON processor"
- ,yq,"Command-line YAML, XML, TOML processor - jq wrapper for YAML/XML/TOML documents"
+ ,go-yq,"Portable command-line YAML processor"
