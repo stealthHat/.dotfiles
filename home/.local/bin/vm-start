@@ -1,4 +1,5 @@
 #!/bin/bash
 
 sudo systemctl start virtqemud.socket virtstoraged.socket virtnetworkd.socket &&
-  virsh -c qemu:///system net-start default
+  virsh -c qemu:///system net-start default &&
+  virsh -c qemu:///system start archlinux
