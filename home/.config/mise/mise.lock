@@ -24,6 +24,17 @@ url = "https://github.com/kubecolor/kubecolor/releases/download/v0.8.0/kubecolor
 url_api = "https://api.github.com/repos/kubecolor/kubecolor/releases/assets/574890521"
 provenance = "github-attestations"
 
+[[tools.merman]]
+version = "0.11.0"
+backend = "aqua:Latias94/merman"
+specifiers = ["latest"]
+
+[tools.merman."platforms.linux-x64"]
+checksum = "sha256:cb51eae6818fb1e6f14ef469ea0b2a67b560c345bf3065513d24f640fa3334b2"
+url = "https://github.com/Latias94/merman/releases/download/v0.11.0/merman-cli-x86_64-unknown-linux-gnu.tar.xz"
+url_api = "https://api.github.com/repos/Latias94/merman/releases/assets/776505663"
+provenance = "github-attestations"
+
 [[tools.packer]]
 version = "1.16.1"
 backend = "aqua:hashicorp/packer"
