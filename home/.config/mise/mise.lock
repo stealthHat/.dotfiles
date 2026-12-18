@@ -14,26 +14,36 @@ url = "https://github.com/nametake/golangci-lint-langserver/releases/download/v0
 url_api = "https://api.github.com/repos/nametake/golangci-lint-langserver/releases/assets/360564690"
 
 [[tools.kubecolor]]
-version = "0.8.0"
+version = "0.9.0"
 backend = "aqua:kubecolor/kubecolor"
 specifiers = ["latest"]
 
 [tools.kubecolor."platforms.linux-x64"]
-checksum = "sha256:87289f8641ba18f4cb491ad6b30baa0da5f769c688aa7ce05489604da6099b28"
-url = "https://github.com/kubecolor/kubecolor/releases/download/v0.8.0/kubecolor_0.8.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/kubecolor/kubecolor/releases/assets/574890521"
+checksum = "sha256:286ef7abc25a1c7b136761b32303b64838929bee83a2ed12e74c67531d7221f2"
+url = "https://github.com/kubecolor/kubecolor/releases/download/v0.9.0/kubecolor_0.9.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/kubecolor/kubecolor/releases/assets/779055609"
 provenance = "github-attestations"
 
 [[tools.merman]]
-version = "0.11.0"
+version = "0.12.3"
 backend = "aqua:Latias94/merman"
 specifiers = ["latest"]
 
 [tools.merman."platforms.linux-x64"]
-checksum = "sha256:cb51eae6818fb1e6f14ef469ea0b2a67b560c345bf3065513d24f640fa3334b2"
-url = "https://github.com/Latias94/merman/releases/download/v0.11.0/merman-cli-x86_64-unknown-linux-gnu.tar.xz"
-url_api = "https://api.github.com/repos/Latias94/merman/releases/assets/776505663"
+checksum = "sha256:a97f41b8e60425b2a2a9b81c5707ff233716692785922775b179549a4d895c55"
+url = "https://github.com/Latias94/merman/releases/download/v0.12.3/merman-cli-x86_64-unknown-linux-gnu.tar.xz"
+url_api = "https://api.github.com/repos/Latias94/merman/releases/assets/854619671"
 provenance = "github-attestations"
+
+[[tools.mongosh]]
+version = "2.14.4"
+backend = "github:mongodb-js/mongosh"
+specifiers = ["latest"]
+
+[tools.mongosh."platforms.linux-x64"]
+checksum = "sha256:1af802ab2bc0230487001d1920fd7ef36bce7088812958e24e84d2b42e36c81d"
+url = "https://github.com/mongodb-js/mongosh/releases/download/v2.14.4/mongosh-2.14.4-linux-x64.tgz"
+url_api = "https://api.github.com/repos/mongodb-js/mongosh/releases/assets/861439638"
 
 [[tools.packer]]
 version = "1.16.1"
