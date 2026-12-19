@@ -1,8 +1,8 @@
 {
   "plugins": {
-    "catppuccin": {
-      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
-      "src": "https://github.com/catppuccin/nvim"
+    "dracula": {
+      "rev": "c689958744a93851b870e17ede7e9cbd28bc7cf8",
+      "src": "https://github.com/dracula/vim"
     },
     "gitsigns.nvim": {
       "rev": "ef707fb93301a9b856f36eae4c8f56f5b988a794",

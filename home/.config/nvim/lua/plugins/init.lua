@@ -1,4 +1,4 @@
-require "plugins.catppuccin"
+require "plugins.dracula"
 require "plugins.mini"
 require "plugins.lspconfig"
 require "plugins.oil"
