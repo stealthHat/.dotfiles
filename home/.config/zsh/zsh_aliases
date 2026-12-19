@@ -14,7 +14,8 @@ alias \
   g='cd ${HOME}/git' \
   s='git status' \
   f='cd "$(fd --type=d | fzf)"' \
-  cd='z'
+  cd='z' \
+  md='mdfried'
 
 alias \
   k='kubecolor' \

@@ -20,3 +20,4 @@
  ,difftastic,"An experimental diff tool that compares files based on their syntax"
  ,jq,"Command-line JSON processor"
  ,go-yq,"Portable command-line YAML processor"
+ ,mdfried,"A markdown viewer for the terminal that renders images and big headers"
