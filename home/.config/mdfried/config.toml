@@ -1,0 +1,21 @@
+font_family = "FiraCode Nerd Font"
+mermaid = "merman-cli render - -o - -f png -s 2 --raster-fit-width 979 --raster-fit-height 435 -t tokyo -b '#282a36'"
+
+[padding]
+type = "centered"
+width = 140
+
+[theme]
+hide_codeblock_language = true
+code_theme = "Dracula"
+header_color = "#bd93f9"
+link_fg = "#ff79c6"
+link_bg = "#343746"
+code_fg = "#50fa7b"
+code_bg = "#21222c"
+emphasis_color = "#ffb86c"
+prefix_color = "#8be9fd"
+blockquote_colors = ["#f1fa8c"]
+hr_color = "#6272a4"
+table_border_color = "#6272a4"
+table_header_color = "#bd93f9"
