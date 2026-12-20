@@ -1,8 +1,8 @@
 #!/bin/bash
 set -eo pipefail
 
-readonly root_dir=$(git rev-parse --show-toplevel)
 readonly script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+readonly root_dir="${script_dir%/*}"
 readonly git_dir="${root_dir%/*}"
 
 __pkg_install() {
